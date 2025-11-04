@@ -1,0 +1,389 @@
+/* Importar tipografías */
+@font-face {
+    font-family: 'Open Sans';
+    src: url('tipografias/Open_Sans/static/OpenSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url('tipografias/Open_Sans/static/OpenSans-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Lilita One';
+    src: url('tipografias/Lilita_One/LilitaOne-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Reset y estilos base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+/* Contenedor principal */
+.contenedor-seccion {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* Encabezado */
+.encabezado {
+    background-color: #fff;
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.1);
+}
+
+.contenedor-encabezado {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 32px;
+    height: 32px;
+}
+
+.texto-logo {
+    font-family: 'Lilita One', sans-serif;
+    font-size: 20px;
+    color: #000;
+}
+
+.navegacion {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.enlace-nav {
+    color: #000;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    transition: opacity 0.2s;
+}
+
+.enlace-nav:hover {
+    opacity: 0.7;
+}
+
+.boton-login {
+    background-color: #5865f2;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.boton-login:hover {
+    background-color: #4752c4;
+}
+
+/* Sección Hero */
+.seccion-hero {
+    background: linear-gradient(135deg, #5865f2 0%, #7289da 100%);
+    padding: 80px 0;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+}
+
+.grid-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.contenido-hero {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.titulo-hero {
+    font-size: 56px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.2;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+.texto-hero {
+    font-size: 20px;
+    color: #fff;
+    line-height: 1.6;
+}
+
+.ilustracion-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ilustracion-hero img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+/* Sección Historia */
+.seccion-historia {
+    background-color: #fff;
+    padding: 100px 0;
+}
+
+.titulo-seccion {
+    font-size: 48px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 32px;
+    line-height: 1.2;
+}
+
+.texto-historia {
+    font-size: 18px;
+    color: #000;
+    line-height: 1.8;
+    max-width: 900px;
+}
+
+/* Sección Prólogo */
+.seccion-prologo {
+    background-color: #fff;
+    padding: 100px 0;
+}
+
+.grid-prologo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.ilustracion-prologo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ilustracion-prologo img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+.contenido-prologo {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.texto-prologo {
+    font-size: 18px;
+    color: #000;
+    line-height: 1.8;
+}
+
+/* Sección Capítulo */
+.seccion-capitulo {
+    background-color: #fff;
+    padding: 100px 0;
+}
+
+.grid-capitulo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.contenido-capitulo {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.texto-capitulo {
+    font-size: 18px;
+    color: #000;
+    line-height: 1.8;
+}
+
+.ilustracion-capitulo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ilustracion-capitulo img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+/* Sección Entra Libre */
+.seccion-entra-libre {
+    background-color: #fff;
+    padding: 100px 0;
+}
+
+.grid-entra-libre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.imagen-entra-libre {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+.imagen-entra-libre video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.contenido-entra-libre {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.texto-entra-libre {
+    font-size: 18px;
+    color: #000;
+    line-height: 1.8;
+}
+
+/* Sección Chats Divertidos */
+.seccion-chats-divertidos {
+    background-color: #23272a;
+    padding: 100px 0;
+}
+
+.grid-chats-divertidos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.contenido-chats-divertidos {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.titulo-claro {
+    color: #fff;
+}
+
+.texto-chats-divertidos {
+    font-size: 18px;
+    color: #fff;
+    line-height: 1.8;
+}
+
+.imagen-chats-divertidos {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.imagen-chats-divertidos video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Pie de página */
+.pie-pagina {
+    background-color: #23272a;
+    padding: 40px 0;
+}
+
+.contenedor-pie {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-pie {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-pie img {
+    width: 32px;
+    height: 32px;
+}
+
+.texto-logo-pie {
+    font-family: 'Lilita One', sans-serif;
+    font-size: 20px;
+    color: #fff;
+}
+
+.redes-sociales {
+    display: flex;
+    gap: 24px;
+    justify-content: flex-end;
+}
+
+.icono-social {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.icono-social:hover {
+    opacity: 0.7;
+}
